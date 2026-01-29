@@ -1,0 +1,1328 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        .generall{
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            max-width: 400px;
+            min-width: 400px;
+            height: 100%;
+            /* box-shadow: rgba(60, 64, 67, 0.3) 0px 1px 2px 0px, rgba(60, 64, 67, 0.15) 0px 1px 3px 1px; */
+        }
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: absolute;
+            padding: 8px;
+            display: flex;
+            gap: 4px;
+            width: 100%;
+            margin-bottom: 20px;
+        }
+        .main{
+            margin-top: 50px;
+        }
+        .main a{
+            margin-left: 23px;
+            text-transform: uppercase;
+            font-size: 11px;
+            font-family: sans-serif;
+            margin-top: 15px;
+        }
+        ul {
+            padding: 0;
+            margin: 0;
+            margin-left: 20px;
+        }
+
+        li {
+            margin: 4px 0;
+        }
+        button {
+            position: absolute;
+            top: 10px; 
+            right: 18px; 
+            box-shadow: none;
+            background-color: #4d90fe;
+            background-image: -webkit-linear-gradient(top,#4d90fe,#4787ed);
+            border: 1px solid #3079ed;
+            color: #fff;
+            border-radius: 2px;
+            cursor: default;
+            font-size: 11px;
+            font-weight: bold;
+            text-align: center;
+            white-space: nowrap;
+            margin-right: 16px;
+            height: 27px;
+            line-height: 27px;
+            min-width: 54px;
+            outline: 0;
+            padding: 0 8px;
+        }
+        input {
+            font-size: 11px;
+            margin: 2px;
+            height: 23px;
+            width: 70%;
+            margin-left: 15px;
+            outline: none;
+        }
+        .footer{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 40px;
+            background: rgb(228, 219, 219);
+            margin-top: 22px;
+            width: 100%;
+            background-color: #f0f0f0;
+            color: #636363;
+            font-family: "Roboto",sans-serif;
+            font-size: 11px;
+            margin-top: 9px;
+            text-align: center;
+            width: 400px;
+        }
+        #ans{
+            list-style: none;
+            margin-top: 5px;
+        }
+        a {
+            text-decoration: none;
+            color: #4d90fe;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="generall">
+        <div class="header">
+            <input type="text" autofocus>
+            <button>Translate</button>
+        </div>
+        <div class="main">
+            <a href="#" >translate this page</a>
+        </div>
+        <ul id="ans"></ul>
+        <div class="footer">
+            <p><span style="color: #636363;">© 2015 Google - </span><a href="#">Extension Options </a>- <a href="#">Google Translate</a></p>
+        </div>
+    </div>
+    <div style="display: none;">
+        <pre>
+            <p class="ques">Real vaqt tizimlari faniga kirish nimani o‘rganadi?</p>
+<div class="options">
+<span>Real vaqt rejimida ishlovchi tizimlarning asosiy tushunchalari va qo‘llanilish sohalarini</span>
+</div>
+<hr>
+
+<p class="ques">Real vaqt tizimi (Real-Time System) ning asosiy xususiyati qaysi?</p>
+<div class="options">
+<span>Natijaning to‘g‘ri bo‘lishi bilan birga belgilangan vaqt ichida olinishi</span>
+</div>
+<hr>
+
+<p class="ques">Qattiq real vaqt tizimi (Hard Real-Time) nimani anglatadi?</p>
+<div class="options">
+<span>Belgilangan vaqt chegarasi buzilsa tizim nosoz hisoblanishini</span>
+</div>
+<hr>
+
+<p class="ques">Yumshoq real vaqt tizimi (Soft Real-Time) ga misol qaysi?</p>
+<div class="options">
+<span>Multimedia va video oqim tizimlari</span>
+</div>
+<hr>
+
+<p class="ques">RTOS nima?</p>
+<div class="options">
+<span>Real vaqt operatsion tizimi</span>
+</div>
+<hr>
+
+<p class="ques">RTOSning asosiy vazifasi nimadan iborat?</p>
+<div class="options">
+<span>Vazifalarni aniq vaqt cheklovlari bilan boshqarishdan</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda task (vazifa) tushunchasi nimani bildiradi?</p>
+<div class="options">
+<span>Mustaqil bajariladigan dasturiy blokni</span>
+</div>
+<hr>
+
+<p class="ques">Thread tushunchasi nimani anglatadi?</p>
+<div class="options">
+<span>Jarayon ichida bajariluvchi eng kichik bajarilish oqimini</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda ustuvorlik (priority) nima uchun muhim?</p>
+<div class="options">
+<span>Muhim vazifalarning birinchi bo‘lib bajarilishini ta'minlash uchun</span>
+</div>
+<hr>
+
+<p class="ques">RTOS rejalashtiruvchisi (scheduler) nima vazifani bajaradi?</p>
+<div class="options">
+<span>Vazifalarning qachon va qaysi tartibda bajarilishini belgilaydi</span>
+</div>
+<hr>
+
+<p class="ques">Preemptive scheduling nimani anglatadi?</p>
+<div class="options">
+<span>Yuqori ustuvor vazifa past ustuvorni to'xtatib bajarilishi</span>
+</div>
+<hr>
+
+<p class="ques">Non-preemptive scheduling nimasi bilan farqlanadi?</p>
+<div class="options">
+<span>Vazifa tugamaguncha boshqasi ishga tushmasligi</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda semaphore nima uchun ishlatiladi?</p>
+<div class="options">
+<span>Resurslarga bir vaqtda murojaatni boshqarish uchun</span>
+</div>
+<hr>
+
+<p class="ques">Mutex va semaphore o'rtasidagi asosiy farq nimada?</p>
+<div class="options">
+<span>Mutex faqat bitta vazifa tomonidan egallanadi</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda interrupt nima?</p>
+<div class="options">
+<span>Tashqi yoki ichki hodisaga tezkor javob mexanizmi</span>
+</div>
+<hr>
+
+<p class="ques">Interrupt Service Routine (ISR) vazifasi nima?</p>
+<div class="options">
+<span>Interruptga javoban bajariladigan kod</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda context switch nimani anglatadi?</p>
+<div class="options">
+<span>Bir vazifadan boshqasiga o'tish jarayoni</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda deterministiklik nima?</p>
+<div class="options">
+<span>Tizim xatti-harakatining oldindan aniq bo'lishi</span>
+</div>
+<hr>
+
+<p class="ques">Embedded tizimlar ko'pincha nima bilan tavsiflanadi?</p>
+<div class="options">
+<span>Aniq vazifa va cheklangan resurslar bilan</span>
+</div>
+<hr>
+
+<p class="ques">Real vaqt tizimlari qaysi sohalarda keng qo'llaniladi?</p>
+<div class="options">
+<span>Sanoat, tibbiyot, aviatsiya va avtomatika tizimlarida</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda vaqt cheklovi (deadline) nimani bildiradi?</p>
+<div class="options">
+<span>Vazifa bajarilishi kerak bo'lgan oxirgi vaqt nuqtasini</span>
+</div>
+<hr>
+
+<p class="ques">Deadline buzilishi qattiq real vaqt tizimida nimaga olib keladi?</p>
+<div class="options">
+<span>Tizim xatosi yoki nosozlikka olib keladi</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda periodic task nima?</p>
+<div class="options">
+<span>Ma'lum vaqt oralig'ida takrorlanib bajariladigan vazifa</span>
+</div>
+<hr>
+
+<p class="ques">Aperiodic task nimasi bilan farqlanadi?</p>
+<div class="options">
+<span>Oldindan aniq vaqti belgilanmagan vazifa</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda response time nimani anglatadi?</p>
+<div class="options">
+<span>So'rov kelishidan javob berilgungacha o'tgan vaqtni</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda jitter tushunchasi nimani bildiradi?</p>
+<div class="options">
+<span>Vaqt kechikishlarining o'zgaruvchanligini</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda latency nimaga bog'liq?</p>
+<div class="options">
+<span>Interrupt va rejalashtirish mexanizmlariga</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda time slicing nima?</p>
+<div class="options">
+<span>Protsessor vaqtini vazifalar o'rtasida bo'lib berish</span>
+</div>
+<hr>
+
+<p class="ques">Round Robin rejalashtirish algoritmining asosiy xususiyati qaysi?</p>
+<div class="options">
+<span>Vazifalarga teng vaqt bo'lagi berilishi</span>
+</div>
+<hr>
+
+<p class="ques">Priority inversion muammosi nimani anglatadi?</p>
+<div class="options">
+<span>Past ustuvor vazifa yuqori ustuvorni bloklab qo'yishi</span>
+</div>
+<hr>
+
+<p class="ques">Priority inheritance protokoli nima uchun ishlatiladi?</p>
+<div class="options">
+<span>Priority inversion muammosini kamaytirish uchun</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda deadlock nimani anglatadi?</p>
+<div class="options">
+<span>Vazifalarning o'zaro resurs kutib qolishi holatini</span>
+</div>
+<hr>
+
+<p class="ques">Deadlockning asosiy sababi qaysi?</p>
+<div class="options">
+<span>Resurslar ustidan noto'g'ri sinxronlash</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda watchdog timer nima vazifani bajaradi?</p>
+<div class="options">
+<span>Tizimni osilib qolishdan himoyalash va qayta ishga tushirish</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda memory management nima uchun muhim?</p>
+<div class="options">
+<span>Cheklangan xotiradan samarali foydalanish uchun</span>
+</div>
+<hr>
+
+<p class="ques">Static memory allocation nimani anglatadi?</p>
+<div class="options">
+<span>Xotira oldindan ajratilishini</span>
+</div>
+<hr>
+
+<p class="ques">Dynamic memory allocation qaysi holatda xavfli bo'lishi mumkin?</p>
+<div class="options">
+<span>Real vaqt cheklovlari mavjud bo'lganda</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda stack overflow nimaga olib keladi?</p>
+<div class="options">
+<span>Dastur xatosi yoki tizim ishdan chiqishiga</span>
+</div>
+<hr>
+
+<p class="ques">Embedded RTOSlarda ko'pincha qaysi xotira turi ishlatiladi?</p>
+<div class="options">
+<span>RAM va Flash xotira</span>
+</div>
+<hr>
+
+<p class="ques">RTOS asosida qurilgan tizimlarning afzalligi nimada?</p>
+<div class="options">
+<span>Yuqori ishonchlilik va oldindan bashorat qilinadigan xatti-harakatda</span>
+</div>
+<hr>
+
+<p class="ques">RTOS arxitekturasi deganda nimani tushunamiz?</p>
+<div class="options">
+<span>Yadro, vazifalar va apparat o'rtasidagi tuzilmani</span>
+</div>
+<hr>
+
+<p class="ques">RTOS yadrosi (kernel) ning asosiy vazifasi nima?</p>
+<div class="options">
+<span>Vazifalarni rejalashtirish va resurslarni boshqarish</span>
+</div>
+<hr>
+
+<p class="ques">Monolithic kernel nimasi bilan tavsiflanadi?</p>
+<div class="options">
+<span>Asosiy xizmatlarning barchasi yadroning ichida joylashishi bilan</span>
+</div>
+<hr>
+
+<p class="ques">Microkernel yondashuvining afzalligi nimada?</p>
+<div class="options">
+<span>Yadroning soddaligi va ishonchliligida</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda IPC (Inter-Process Communication) nima uchun kerak?</p>
+<div class="options">
+<span>Vazifalar o'rtasida ma'lumot almashish uchun</span>
+</div>
+<hr>
+
+<p class="ques">Message queue mexanizmi nimani ta'minlaydi?</p>
+<div class="options">
+<span>Vazifalar o'rtasida tartibli xabar almashishni</span>
+</div>
+<hr>
+
+<p class="ques">Event flaglar RTOSda nima uchun ishlatiladi?</p>
+<div class="options">
+<span>Hodisa sodir bo'lganini vazifalarga bildirish uchun</span>
+</div>
+<hr>
+
+<p class="ques">Software timerlar nimaga xizmat qiladi?</p>
+<div class="options">
+<span>Belgilangan vaqt o'tgach amal bajarishga</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda tick rate nimani anglatadi?</p>
+<div class="options">
+<span>Tizim taymeri chastotasini</span>
+</div>
+<hr>
+
+<p class="ques">Tickless RTOS yondashuvi nimasi bilan foydali?</p>
+<div class="options">
+<span>Energiya sarfini kamaytirishi bilan</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda context switch vaqti nimaga ta'sir qiladi?</p>
+<div class="options">
+<span>Tizimning umumiy javob tezligiga</span>
+</div>
+<hr>
+
+<p class="ques">Deterministic scheduler nimani kafolatlaydi?</p>
+<div class="options">
+<span>Vazifalarning oldindan bashorat qilinadigan bajarilishini</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda idle task nima vazifani bajaradi?</p>
+<div class="options">
+<span>Hech qanday vazifa bo'lmaganda protsessorni band qiladi</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda CPU utilization nimani bildiradi?</p>
+<div class="options">
+<span>Protsessor bandlik darajasini</span>
+</div>
+<hr>
+
+<p class="ques">RTOS tizimlarini testlash nima uchun muhim?</p>
+<div class="options">
+<span>Vaqt cheklovlari va ishonchlilikni tekshirish uchun</span>
+</div>
+<hr>
+
+<p class="ques">Latency testlari nimani aniqlaydi?</p>
+<div class="options">
+<span>Tizimning kechikish vaqtlarini</span>
+</div>
+<hr>
+
+<p class="ques">RTOS profiling vositalari nima uchun ishlatiladi?</p>
+<div class="options">
+<span>Tizim ishlashini tahlil qilish uchun</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda benchmark o'tkazish nimani beradi?</p>
+<div class="options">
+<span>Turli tizimlarning samaradorligini solishtirish imkonini</span>
+</div>
+<hr>
+
+<p class="ques">RTOS asosida qurilgan tizimlar nima sababli sanoatda keng qo'llaniladi?</p>
+<div class="options">
+<span>Yuqori ishonchlilik va real vaqt kafolati sababli</span>
+</div>
+<hr>
+
+<p class="ques">Qurilma drayverlari RTOSda nima uchun muhim?</p>
+<div class="options">
+<span>Apparat qurilmalar bilan to'g'ridan-to'g'ri muloqotni ta'minlash uchun</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda interrupt-driven programming nimani anglatadi?</p>
+<div class="options">
+<span>Hodisaga asoslangan tezkor dasturlash uslubini</span>
+</div>
+<hr>
+
+<p class="ques">Interrupt latency nimaga ta'sir qiladi?</p>
+<div class="options">
+<span>Tizimning tashqi hodisalarga javob tezligiga</span>
+</div>
+<hr>
+
+<p class="ques">Nested interruptlar nimani anglatadi?</p>
+<div class="options">
+<span>Bir interrupt boshqasini uzib yuborishi holatini</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda ISR yozishda asosiy qoida qaysi?</p>
+<div class="options">
+<span>Kodni qisqa va tez bajariladigan qilish</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda device abstraction layer nima vazifani bajaradi?</p>
+<div class="options">
+<span>Apparatga bog'liqlikni kamaytirish uchun</span>
+</div>
+<hr>
+
+<p class="ques">RTOS fayl tizimlari nimani ta'minlaydi?</p>
+<div class="options">
+<span>Doimiy xotirada ma'lumot saqlashni</span>
+</div>
+<hr>
+
+<p class="ques">Embedded RTOSlarda ko'pincha qaysi fayl tizimi ishlatiladi?</p>
+<div class="options">
+<span>Yengil va soddalashtirilgan fayl tizimlari</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda virtual qurilmalar nima uchun ishlatiladi?</p>
+<div class="options">
+<span>Test va simulyatsiya maqsadlarida</span>
+</div>
+<hr>
+
+<p class="ques">RTOSni QEMU kabi muhitda ishga tushirish nimani beradi?</p>
+<div class="options">
+<span>Apparat bo'lmasdan sinovdan o'tkazish imkonini</span>
+</div>
+<hr>
+
+<p class="ques">FreeRTOS nimasi bilan mashhur?</p>
+<div class="options">
+<span>Yengil va keng tarqalgan ochiq kodli RTOS ekanligi bilan</span>
+</div>
+<hr>
+
+<p class="ques">Zephyr RTOSning afzalligi nimada?</p>
+<div class="options">
+<span>Zamonaviy va modulli arxitekturaga egaligida</span>
+</div>
+<hr>
+
+<p class="ques">RTEMS RTOS asosan qayerda qo'llaniladi?</p>
+<div class="options">
+<span>Sanoat va kosmik tizimlarda</span>
+</div>
+<hr>
+
+<p class="ques">RTOSni mikrokontroller bilan integratsiya qilish nimani talab qiladi?</p>
+<div class="options">
+<span>Apparat resurslarini chuqur tushunishni</span>
+</div>
+<hr>
+
+<p class="ques">Arduino bilan RTOS ishlatishning asosiy maqsadi nima?</p>
+<div class="options">
+<span>Real vaqt vazifalarini boshqarishni o'rganish</span>
+</div>
+<hr>
+
+<p class="ques">Sensorlardan real vaqtda ma'lumot olish nimani talab qiladi?</p>
+<div class="options">
+<span>Tezkor ishlov va aniq vaqt boshqaruvini</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda polling usuli nimasi bilan farqlanadi?</p>
+<div class="options">
+<span>Doimiy tekshirish orqali ishlashi bilan</span>
+</div>
+<hr>
+
+<p class="ques">Polling va interrupt asosidagi yondashuv farqi nimada?</p>
+<div class="options">
+<span>Interrupt resursni kamroq band qiladi</span>
+</div>
+<hr>
+
+<p class="ques">RTOS asosida datchiklarni boshqarishning afzalligi nimada?</p>
+<div class="options">
+<span>O'lchovlarni aniq va o'z vaqtida olishda</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda benchmarking nimani baholaydi?</p>
+<div class="options">
+<span>Vazifalar bajarilish vaqti va tizim samaradorligini</span>
+</div>
+<hr>
+
+<p class="ques">Latency optimallashtirishning asosiy maqsadi nima?</p>
+<div class="options">
+<span>Kechikishlarni minimal darajaga tushirish</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda priority ceiling protokoli nima uchun qo'llaniladi?</p>
+<div class="options">
+<span>Resurslar uchun ustuvorlik to'qnashuvini oldini olish</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda rate-monotonic scheduling (RMS) nimaga asoslanadi?</p>
+<div class="options">
+<span>Vazifa periodining kichikligiga</span>
+</div>
+<hr>
+
+<p class="ques">Earliest Deadline First (EDF) algoritmining afzalligi nimada?</p>
+<div class="options">
+<span>Deadlinega eng yaqin vazifani tanlashda</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda schedulability analysis nima?</p>
+<div class="options">
+<span>Vazifalar vaqtida bajarilishini matematik tekshirish</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda overload holati nimani anglatadi?</p>
+<div class="options">
+<span>Tizim yuklamasi imkoniyatdan oshib ketishini</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda graceful degradation nimani bildiradi?</p>
+<div class="options">
+<span>Yuklama oshganda tizimning bosqichma-bosqich soddalashuvi</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda fault tolerance nima uchun muhim?</p>
+<div class="options">
+<span>Nosozliklarga qaramay ishlashni davom ettirish uchun</span>
+</div>
+<hr>
+
+<p class="ques">Redundancy RTOS tizimlarida nimani ta'minlaydi?</p>
+<div class="options">
+<span>Ishonchlilikni oshirishni</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda health monitoring nima vazifani bajaradi?</p>
+<div class="options">
+<span>Tizim holatini doimiy kuzatishni</span>
+</div>
+<hr>
+
+<p class="ques">Safety-critical tizimlarga misol qaysi?</p>
+<div class="options">
+<span>Aviatsiya va tibbiy qurilmalar</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda certification (sertifikatlash) nima uchun kerak?</p>
+<div class="options">
+<span>Xavfsizlik va standartlarga moslikni tasdiqlash uchun</span>
+</div>
+<hr>
+
+<p class="ques">DO-178C standarti qaysi soha uchun mo'ljallangan?</p>
+<div class="options">
+<span>Aviatsion dasturiy ta'minot uchun</span>
+</div>
+<hr>
+
+<p class="ques">IEC 61508 standarti nimani qamrab oladi?</p>
+<div class="options">
+<span>Funktsional xavfsizlikni</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda real-time logging nima uchun muhim?</p>
+<div class="options">
+<span>Nosozliklarni tahlil qilish uchun</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda tracing vositalari nima beradi?</p>
+<div class="options">
+<span>Vazifalar va hodisalar vaqt chizig'ini</span>
+</div>
+<hr>
+
+<p class="ques">RTOS asosida mini-loyiha bajarishning asosiy maqsadi nima?</p>
+<div class="options">
+<span>Nazariy bilimlarni amaliyotda sinash</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda tizim integratsiyasi nimani anglatadi?</p>
+<div class="options">
+<span>Dasturiy va apparat qismlarni birlashtirishni</span>
+</div>
+<hr>
+
+<p class="ques">RTOS asosida ishlab chiqilgan tizimlarni baholash nimaga asoslanadi?</p>
+<div class="options">
+<span>Vaqt, ishonchlilik va xavfsizlik mezonlariga</span>
+</div>
+<hr>
+
+<p class="ques">RTOS asosida real loyihani loyihalashda birinchi qadam nima?</p>
+<div class="options">
+<span>Talablarni aniqlash va vaqt cheklovlarini belgilash</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda tizim talablarini aniqlash nimaga yordam beradi?</p>
+<div class="options">
+<span>Resurslarni to'g'ri rejalashtirishga</span>
+</div>
+<hr>
+
+<p class="ques">Real vaqt tizimida worst-case execution time (WCET) nima?</p>
+<div class="options">
+<span>Vazifaning eng yomon holatda bajarilish vaqtini</span>
+</div>
+<hr>
+
+<p class="ques">WCET ni aniqlash nima uchun muhim?</p>
+<div class="options">
+<span>Deadline buzilmasligini kafolatlash uchun</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda task set nimani anglatadi?</p>
+<div class="options">
+<span>Tizimda ishlovchi barcha vazifalar majmuasini</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda load balancing nima vazifani bajaradi?</p>
+<div class="options">
+<span>Yuklamani vazifalar o'rtasida taqsimlashni</span>
+</div>
+<hr>
+
+<p class="ques">Ko'p yadroli RTOS tizimlarining afzalligi nimada?</p>
+<div class="options">
+<span>Parallel ishlov orqali unumdorlik oshishida</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda affinity tushunchasi nimani bildiradi?</p>
+<div class="options">
+<span>Vazifaning ma'lum protsessorga bog'lanishini</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda power management nima uchun muhim?</p>
+<div class="options">
+<span>Energiya sarfini kamaytirish uchun</span>
+</div>
+<hr>
+
+<p class="ques">Low-power mode RTOSlarda qachon ishlatiladi?</p>
+<div class="options">
+<span>Faol vazifalar bo'lmaganda energiyani tejash uchun</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda real-time communication protokollari nima uchun kerak?</p>
+<div class="options">
+<span>Qurilmalar o'rtasida kechikishsiz aloqa uchun</span>
+</div>
+<hr>
+
+<p class="ques">CAN bus real vaqt tizimlarida nimasi bilan mashhur?</p>
+<div class="options">
+<span>Deterministik va ishonchli aloqa bilan</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda Ethernet asosidagi real-time protokollar nimani ta'minlaydi?</p>
+<div class="options">
+<span>Tarmoq orqali real vaqt ma'lumot almashinuvini</span>
+</div>
+<hr>
+
+<p class="ques">RTOS asosida ishlab chiqilgan tizimlarni sinovdan o'tkazish qaysi bosqichda muhim?</p>
+<div class="options">
+<span>Har bir rivojlanish bosqichida</span>
+</div>
+<hr>
+
+<p class="ques">Integration testing RTOS tizimlarida nimani tekshiradi?</p>
+<div class="options">
+<span>Modullar o'zaro to'g'ri ishlashini</span>
+</div>
+<hr>
+
+<p class="ques">System testing real vaqt tizimlarida nimani baholaydi?</p>
+<div class="options">
+<span>Butun tizimning vaqt va funksional talablariga mosligini</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda stress testing nima maqsadda o'tkaziladi?</p>
+<div class="options">
+<span>Maksimal yuklama ostida tizim barqarorligini tekshirish uchun</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda maintenance bosqichi nimani anglatadi?</p>
+<div class="options">
+<span>Tizimni qo'llab-quvvatlash va yangilash jarayonini</span>
+</div>
+<hr>
+
+<p class="ques">Real vaqt tizimlari bo'yicha mutaxassis uchun eng muhim ko'nikma qaysi?</p>
+<div class="options">
+<span>Vaqt cheklovlarini tahlil qila olish</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda xavfsizlik (security) talablari nimani qamrab oladi?</p>
+<div class="options">
+<span>Ruxsatsiz kirish va buzilishlardan himoyalashni</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda access control nima uchun kerak?</p>
+<div class="options">
+<span>Resurslarga kim va qanday kirishini cheklash uchun</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda memory protection nimani ta'minlaydi?</p>
+<div class="options">
+<span>Vazifalarning xotiraga noqonuniy murojaatini oldini olishni</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda secure boot nimani anglatadi?</p>
+<div class="options">
+<span>Tizim faqat ishonchli kod bilan ishga tushishini</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda kriptografiya qaysi maqsadda qo'llaniladi?</p>
+<div class="options">
+<span>Ma'lumotlarni himoyalash va maxfiyligini ta'minlash uchun</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda authentication nima?</p>
+<div class="options">
+<span>Foydalanuvchi yoki qurilmani tekshirish jarayoni</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda authorization nimani bildiradi?</p>
+<div class="options">
+<span>Ruxsat darajalarini belgilashni</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda secure communication nima uchun muhim?</p>
+<div class="options">
+<span>Ma'lumot almashuvini himoyalash uchun</span>
+</div>
+<hr>
+
+<p class="ques">RTOS asosida IoT qurilmalarining xususiyati nimada?</p>
+<div class="options">
+<span>Cheklangan resurs va real vaqt talablarida ishlashida</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda firmware yangilash (OTA) nima uchun kerak?</p>
+<div class="options">
+<span>Xatolarni tuzatish va funksiyalarni yangilash uchun</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda reliability va availability farqi nimada?</p>
+<div class="options">
+<span>Ishonchlilik va uzluksiz ishlash tushunchalarida</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda redundancy turlari nima uchun qo'llaniladi?</p>
+<div class="options">
+<span>Nosozliklarda tizimni saqlab qolish uchun</span>
+</div>
+<hr>
+
+<p class="ques">RTOS asosida ishlab chiqishda hujjatlashtirish nima uchun muhim?</p>
+<div class="options">
+<span>Tizimni tushunish va qo'llab-quvvatlashni yengillashtirish uchun</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda lifecycle management nimani anglatadi?</p>
+<div class="options">
+<span>Tizimning butun hayotiy siklini boshqarishni</span>
+</div>
+<hr>
+
+<p class="ques">RTOS asosida ishlab chiqishda risk analysis nima uchun kerak?</p>
+<div class="options">
+<span>Mumkin bo'lgan xatarlarni oldindan aniqlash uchun</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda compliance nimani bildiradi?</p>
+<div class="options">
+<span>Standart va talablarga moslikni</span>
+</div>
+<hr>
+
+<p class="ques">RTOS asosida ishlab chiqilgan mahsulotni sertifikatlash nimani ta'minlaydi?</p>
+<div class="options">
+<span>Xavfsizlik va ishonchlilikni rasmiy tasdiqlashni</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda deployment bosqichi nimani anglatadi?</p>
+<div class="options">
+<span>Tizimni real muhitga joylashtirishni</span>
+</div>
+<hr>
+
+<p class="ques">RTOS asosida ishlab chiqishda maintenance strategiyasi nima uchun zarur?</p>
+<div class="options">
+<span>Uzoq muddatli barqaror ishlashni ta'minlash uchun</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda arxitektura qarorini tanlashda eng muhim omil qaysi?</p>
+<div class="options">
+<span>Vaqt cheklovlari va ishonchlilik talablari</span>
+</div>
+<hr>
+
+<p class="ques">Hard real-time tizimlar uchun qaysi yondashuv mosroq?</p>
+<div class="options">
+<span>Deterministik rejalashtirish va qat'iy deadline nazorati</span>
+</div>
+<hr>
+
+<p class="ques">Soft real-time tizimlarda qaysi ko'rsatkich ko'proq muhim?</p>
+<div class="options">
+<span>O'rtacha javob vaqti va sifat</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda resurslardan foydalanishni optimallashtirish nimani beradi?</p>
+<div class="options">
+<span>Kechikishlarni kamaytirish va barqarorlikni oshirish</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda vazifalarni guruhlash (task grouping) nima uchun foydali?</p>
+<div class="options">
+<span>Rejalashtirishni soddalashtirish va boshqarishni yengillashtirish</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda inter-task communication dizayni nimaga ta'sir qiladi?</p>
+<div class="options">
+<span>Kechikish va ishonchlilikka</span>
+</div>
+<hr>
+
+<p class="ques">Real loyiha uchun RTOS tanlashda qaysi omil muhim emas?</p>
+<div class="options">
+<span>Grafik interfeys ko'rinishi</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda test ssenariylarini tuzishning maqsadi nima?</p>
+<div class="options">
+<span>Chekka holatlarni oldindan aniqlash</span>
+</div>
+<hr>
+
+<p class="ques">Real vaqt tizimlarida field testing nima beradi?</p>
+<div class="options">
+<span>Haqiqiy muhitda ishlashni tekshirish</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda regressiya testing nima uchun kerak?</p>
+<div class="options">
+<span>O'zgarishlardan keyin xatolar chiqmasligini tekshirish</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda konfiguratsiyani boshqarish (configuration management) nimani ta'minlaydi?</p>
+<div class="options">
+<span>Barqaror va nazorat qilinadigan o'zgarishlarni</span>
+</div>
+<hr>
+
+<p class="ques">RTOS asosida loyiha hujjatlari qaysi bosqichda yangilanadi?</p>
+<div class="options">
+<span>Har bir o'zgarishdan so'ng</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda qaror qabul qilishda trade-off nimani anglatadi?</p>
+<div class="options">
+<span>Bir talabni yaxshilab, boshqasini cheklash zaruratini</span>
+</div>
+<hr>
+
+<p class="ques">RTOS asosida ishlab chiqishda stakeholderlar kimlar?</p>
+<div class="options">
+<span>Buyurtmachi, ishlab chiquvchi va foydalanuvchilar</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda risk mitigation strategiyasi nimaga xizmat qiladi?</p>
+<div class="options">
+<span>Aniqlangan xatarlarning ta'sirini kamaytirishga</span>
+</div>
+<hr>
+
+<p class="ques">RTOS loyihalarida muvaffaqiyat mezoni qaysi?</p>
+<div class="options">
+<span>Vaqt talablariga rioya va barqaror ishlash</span>
+</div>
+<hr>
+
+<p class="ques">RTOS asosida tizimni qabul qilish (acceptance) nimaga asoslanadi?</p>
+<div class="options">
+<span>Oldindan belgilangan talablar bajarilishiga</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda uzluksiz takomillashtirish (continuous improvement) nimani anglatadi?</p>
+<div class="options">
+<span>Jarayon va tizimni doimiy yaxshilashni</span>
+</div>
+<hr>
+
+<p class="ques">RTOS bo'yicha yakuniy baholashda qaysi jihat muhim?</p>
+<div class="options">
+<span>Amaliy ishlash, vaqt va xavfsizlik ko'rsatkichlari</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda real loyiha uchun arxitektura hujjati nimani o'z ichiga oladi?</p>
+<div class="options">
+<span>Tizim komponentlari va ularning o'zaro aloqalarini</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda talablar izchilligi (traceability) nima uchun kerak?</p>
+<div class="options">
+<span>Talablar va testlar o'rtasidagi bog'liqlikni ta'minlash uchun</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda timing diagramlar nimani ko'rsatadi?</p>
+<div class="options">
+<span>Vazifalar va hodisalarning vaqt bo'yicha ketma-ketligini</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda state machine yondashuvi nima uchun qulay?</p>
+<div class="options">
+<span>Murakkab holatlarni aniq va boshqariladigan qilish uchun</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda error handling strategiyasi nimani ta'minlaydi?</p>
+<div class="options">
+<span>Xatolarni aniqlash va xavfsiz tiklanishni</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda fail-safe mexanizmi nimani anglatadi?</p>
+<div class="options">
+<span>Nosozlikda xavfsiz holatga o'tishni</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda watchdog strategiyasini to'g'ri sozlash nimaga yordam beradi?</p>
+<div class="options">
+<span>Osilib qolishlarni tez aniqlash va tiklashga</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda log darajalarini (log levels) belgilash nima uchun muhim?</p>
+<div class="options">
+<span>Keraksiz yuklamani kamaytirish va tahlilni osonlashtirish uchun</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda vaqt sinxronlash (time synchronization) nimaga xizmat qiladi?</p>
+<div class="options">
+<span>Bir nechta qurilmada vaqtni moslashtirishga</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda deterministik I/O nima bilan tavsiflanadi?</p>
+<div class="options">
+<span>Kirish-chiqish kechikishlarining oldindan ma'lum bo'lishi bilan</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda scheduling policy tanlash nimaga ta'sir qiladi?</p>
+<div class="options">
+<span>Javob vaqti va deadline bajarilishiga</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda test avtomatlashtirish nimani beradi?</p>
+<div class="options">
+<span>Takrorlanuvchi testlarni tez va barqaror bajarishni</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda hardware-in-the-loop (HIL) testlash nimani anglatadi?</p>
+<div class="options">
+<span>Haqiqiy apparat bilan simulyatsiya orqali sinovni</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda performance regression nimani bildiradi?</p>
+<div class="options">
+<span>O'zgarishlardan so'ng unumdorlikning pasayishini</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda release management nima uchun kerak?</p>
+<div class="options">
+<span>Versiyalarni boshqarish va barqaror yetkazib berish uchun</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda rollback mexanizmi nimaga xizmat qiladi?</p>
+<div class="options">
+<span>Muammo bo'lsa oldingi barqaror versiyaga qaytishga</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda long-term support (LTS) nimani anglatadi?</p>
+<div class="options">
+<span>Uzoq muddat yangilanish va qo'llab-quvvatlashni</span>
+</div>
+<hr>
+
+<p class="ques">RTOS loyihalarida bilimlarni uzatish (knowledge transfer) nima uchun muhim?</p>
+<div class="options">
+<span>Jamoa almashganda uzluksizlikni saqlash uchun</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda ekspluatatsiya jarayonida eng muhim ko'rsatkich qaysi?</p>
+<div class="options">
+<span>Barqarorlik va vaqt talablariga rioya</span>
+</div>
+<hr>
+
+<p class="ques">RTOS asosida yakuniy tizimni topshirishda birinchi tekshiriladigan jihat qaysi?</p>
+<div class="options">
+<span>Deadline va vaqt talablariga moslik</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda yakuniy testlash natijalari nimani ko'rsatadi?</p>
+<div class="options">
+<span>Tizim talablariga mosligini</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda acceptance test muvaffaqiyatli o'tishi nimani anglatadi?</p>
+<div class="options">
+<span>Buyurtmachi talablarining bajarilganini</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda real ekspluatatsiya paytida monitoring nima uchun zarur?</p>
+<div class="options">
+<span>Nosozliklarni erta aniqlash uchun</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda xizmat ko'rsatish (support) bosqichi nimani o'z ichiga oladi?</p>
+<div class="options">
+<span>Xatolarni tuzatish va yangilashlarni</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda tizimni modernizatsiya qilishning asosiy sababi qaysi?</p>
+<div class="options">
+<span>Yangi talab va texnologiyalarga moslashish</span>
+</div>
+<hr>
+
+<p class="ques">RTOS asosida ishlab chiqilgan tizimlarda audit nima uchun o'tkaziladi?</p>
+<div class="options">
+<span>Xavfsizlik va standartlarga moslikni tekshirish uchun</span>
+</div>
+<hr>
+
+<p class="ques">RTOS loyihalarida hujjatlarning dolzarbligi nimani ta'minlaydi?</p>
+<div class="options">
+<span>Tizimni to'g'ri tushunish va qo'llab-quvvatlashni</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda bilimlar bazasini yuritish nima uchun foydali?</p>
+<div class="options">
+<span>Tajriba va yechimlarni saqlash uchun</span>
+</div>
+<hr>
+
+<p class="ques">RTOS mutaxassisining kasbiy rivoji nimaga bog'liq?</p>
+<div class="options">
+<span>Amaliy tajriba va doimiy o'rganishga</span>
+</div>
+<hr>
+
+<p class="ques">RTOS sohasida jamoada ishlashning afzalligi nimada?</p>
+<div class="options">
+<span>Murakkab muammolarni tez va sifatli hal qilishda</span>
+</div>
+<hr>
+
+<p class="ques">RTOS asosida ishlab chiqilgan tizimlar uchun hujjat topshirish nimani bildiradi?</p>
+<div class="options">
+<span>Loyiha rasmiy yakunlanganini</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda yakuniy baholash komissiyasi nimani ko'rib chiqadi?</p>
+<div class="options">
+<span>Tizim ishlashi, vaqt va xavfsizlikni</span>
+</div>
+<hr>
+
+<p class="ques">RTOS fanini o'rganishning asosiy natijasi nima?</p>
+<div class="options">
+<span>Real vaqt tizimlarini loyihalash va tahlil qila olish</span>
+</div>
+<hr>
+
+<p class="ques">RTOS bo'yicha bilimlar qaysi sohada eng ko'p qo'llaniladi?</p>
+<div class="options">
+<span>Sanoat, avtomatika va xavfsizlik tizimlarida</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda kelajak tendensiyalaridan biri qaysi?</p>
+<div class="options">
+<span>IoT va aqlli tizimlar bilan integratsiya</span>
+</div>
+<hr>
+
+<p class="ques">RTOS asosida ishlovchi tizimlar uchun barqarorlik nimani anglatadi?</p>
+<div class="options">
+<span>Uzoq vaqt davomida xatosiz ishlashni</span>
+</div>
+<hr>
+
+<p class="ques">RTOSda tizim samaradorligini oshirishning eng to'g'ri yo'li qaysi?</p>
+<div class="options">
+<span>Rejalashtirish va resurslarni optimallashtirish</span>
+</div>
+<hr>
+
+<p class="ques">RTOS bo'yicha kurs yakunida talabadan kutiladigan natija qaysi?</p>
+<div class="options">
+<span>Mustaqil real vaqt tizimi loyihasini tushunish va baholash</span>
+</div>
+<hr>
+
+<p class="ques">RTOS fanini muvaffaqiyatli o'zlashtirish nimani ta'minlaydi?</p>
+<div class="options">
+<span>Murakkab texnik tizimlarda ishlash imkoniyatini</span>
+</div>
+<hr>
+
+<p class="ques">RTOS bilimlari muhandislik qarorlariga qanday ta'sir qiladi?</p>
+<div class="options">
+<span>Vaqt va xavfsizlikka asoslangan ongli qarorlar qabul qilishga</span>
+</div>
+<hr>
+
+<p class="ques">RTOS asosida ishlovchi tizimlar kelajakda qaysi yo'nalishda rivojlanmoqda?</p>
+<div class="options">
+<span>Aqlli, avtonom va IoT bilan bog'liq tizimlar tomon</span>
+</div>
+<hr>
+
+<p class="ques">RTOS fanini o'rganish talabaga qanday ustunlik beradi?</p>
+<div class="options">
+<span>Murakkab real vaqt muammolarini hal qila olish imkonini</span>
+</div>
+<hr>
+
+<p class="ques">RTOS bo'yicha bilimlar qaysi mutaxassisliklar uchun eng muhim?</p>
+<div class="options">
+<span>Avtomatika, robototexnika va embedded tizimlar uchun</span>
+</div>
+<hr>
+
+<p class="ques">Zephyr RTOSning afzalligi nimada?</p>
+<div class="options">
+<span>Zamonaviy va modulli arxitekturaga egaligida</span>
+</div>
+<hr>
+
+<p class="ques">RTEMS RTOS asosan qayerda qo'llaniladi?</p>
+<div class="options">
+<span>Sanoat va kosmik tizimlarda</span>
+</div>
+<hr></pre>    
+        <!---->
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

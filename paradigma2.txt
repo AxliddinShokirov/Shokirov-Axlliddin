@@ -1,0 +1,1505 @@
+<p class="ques">Sun’iy intellekt nima?</p>
+<div class="options">
+<span>Odamlarga o‘xshash fikrlash va qaror qabul qilish qobiliyatiga ega tizimlar yaratish</span>
+</div>
+<hr>
+<p class="ques">Sun’iy intellektning asosiy maqsadi nima?</p>
+<div class="options">
+<span>Inson aql-idrokiga o‘xshash muammolarni hal qiladigan tizimlar yaratish</span>
+</div>
+<hr>
+<p class="ques">Sun’iy intellekt atamasi birinchi marta qachon ishlatilgan?</p>
+<div class="options">
+<span>1956-yilda</span>
+</div>
+<hr>
+<p class="ques">Sun’iy intellekt asoschisi kim?</p>
+<div class="options">
+<span>John McCarthy</span>
+</div>
+<hr>
+<p class="ques">Sun’iy intellektning asosiy vazifasi nima?</p>
+<div class="options">
+<span>Ma’lumotlardan o‘rganish va qaror qabul qilish</span>
+</div>
+<hr>
+<p class="ques">Sun’iy intellekt qaysi qobiliyatni taqlid qiladi?</p>
+<div class="options">
+<span>Inson aqlini</span>
+</div>
+<hr>
+<p class="ques">Sun’iy intellekt rivojlanish bosqichlari nimani bildiradi?</p>
+<div class="options">
+<span>Sun’iy intellektning tarixiy taraqqiyotini</span>
+</div>
+<hr>
+<p class="ques">Dastlabki sun’iy intellekt tizimlari nimaga asoslangan?</p>
+<div class="options">
+<span>Qoidalar va mantiqiy xulosalarga</span>
+</div>
+<hr>
+<p class="ques">Mashinali o‘rganish nima?</p>
+<div class="options">
+<span>Kompyuterlarning ma’lumotlardan o‘rganish qobiliyati</span>
+</div>
+<hr>
+<p class="ques">Sun’iy intellektning zamonaviy yo‘nalishlaridan biri qaysi?</p>
+<div class="options">
+<span>Chuqur o‘rganish (Deep Learning)</span>
+</div>
+<hr>
+<p class="ques">Sun’iy intellekt qaysi sohalarda qo‘llaniladi?</p>
+<div class="options">
+<span>Tibbiyot, moliya, ta’lim va transport</span>
+</div>
+<hr>
+<p class="ques">Sun’iy intellektning kuchli tomoni nima?</p>
+<div class="options">
+<span>Katta hajmdagi ma’lumotni tez tahlil qilish</span>
+</div>
+<hr>
+<p class="ques">Sun’iy intellekt yordamida nima amalga oshiriladi?</p>
+<div class="options">
+<span>Avtomatik qaror qabul qilish</span>
+</div>
+<hr>
+<p class="ques">Ekspert tizimlar nimaga xizmat qiladi?</p>
+<div class="options">
+<span>Mutaxassis bilimlariga asoslangan qaror chiqarishga</span>
+</div>
+<hr>
+<p class="ques">Sun’iy intellekt tarixidagi muhim yutuq qaysi?</p>
+<div class="options">
+<span>Kompyuter shaxmatda insonni yengishi</span>
+</div>
+<hr>
+<p class="ques">Sun’iy intellektning asosiy komponenti nima?</p>
+<div class="options">
+<span>Ma’lumotlar</span>
+</div>
+<hr>
+<p class="ques">Sun’iy intellekt nima qiladi?</p>
+<div class="options">
+<span>Tahlil va bashorat</span>
+</div>
+<hr>
+<p class="ques">Sun’iy intellekt rivojiga nima yordam berdi?</p>
+<div class="options">
+<span>Katta ma’lumotlar va kuchli kompyuterlar</span>
+</div>
+<hr>
+<p class="ques">Sun’iy intellekt etik muammolari nimaga taalluqli?</p>
+<div class="options">
+<span>Xavfsizlik va inson huquqlariga</span>
+</div>
+<hr>
+<p class="ques">Sun’iy intellekt kelajagi nimaga qaratilgan?</p>
+<div class="options">
+<span>Inson hayotini qulay va samarali qilishga</span>
+</div>
+<hr>
+<p class="ques">Intellektual tizim nima?</p>
+<div class="options">
+<span>Bilimlarga asoslanib muammo yechadigan tizim</span>
+</div>
+<hr>
+<p class="ques">Intellektual tizim arxitekturasi nimani bildiradi?</p>
+<div class="options">
+<span>Tizimning ichki tuzilishi va qismlarining joylashuvi</span>
+</div>
+<hr>
+<p class="ques">Intellektual tizimning eng muhim qismi qaysi?</p>
+<div class="options">
+<span>Bilimlar bazasi</span>
+</div>
+<hr>
+<p class="ques">Bilimlar bazasi nima?</p>
+<div class="options">
+<span>Tizimdagi faktlar va qoidalar to‘plami</span>
+</div>
+<hr>
+<p class="ques">Xulosa chiqarish mexanizmi vazifasi nima?</p>
+<div class="options">
+<span>Bilimlar asosida qaror chiqarish</span>
+</div>
+<hr>
+<p class="ques">Interfeys nima uchun kerak?</p>
+<div class="options">
+<span>Foydalanuvchi bilan tizim o‘rtasida aloqa uchun</span>
+</div>
+<hr>
+<p class="ques">Intellektual tizim qanday ishlaydi?</p>
+<div class="options">
+<span>Ma’lumotni tahlil qilib xulosa chiqaradi</span>
+</div>
+<hr>
+<p class="ques">Intellektual tizim qaysi turdagi bilimdan foydalanadi?</p>
+<div class="options">
+<span>Formal va mantiqiy bilimlardan</span>
+</div>
+<hr>
+<p class="ques">Qoidalar nimani bildiradi?</p>
+<div class="options">
+<span>Agar–unda (IF–THEN) ko‘rinishidagi bilimlarni</span>
+</div>
+<hr>
+<p class="ques">Xulosa chiqarish mexanizmi qanday ishlaydi?</p>
+<div class="options">
+<span>Qoidalar asosida natija hosil qiladi</span>
+</div>
+<hr>
+<p class="ques">Intellektual tizim foydalanuvchiga qanday yordam beradi?</p>
+<div class="options">
+<span>Maslahat va qarorlar beradi</span>
+</div>
+<hr>
+<p class="ques">Ekspert tizim nima?</p>
+<div class="options">
+<span>Mutaxassis bilimlariga asoslangan intellektual tizim</span>
+</div>
+<hr>
+<p class="ques">Intellektual tizimlarda ma’lumot qayerda saqlanadi?</p>
+<div class="options">
+<span>Bilimlar bazasida</span>
+</div>
+<hr>
+<p class="ques">Foydalanuvchi savolni qaysi qism orqali kiritadi?</p>
+<div class="options">
+<span>Interfeys orqali</span>
+</div>
+<hr>
+<p class="ques">Intellektual tizim qanday qaror qabul qiladi?</p>
+<div class="options">
+<span>Qoidalar va bilimlarga asoslanib</span>
+</div>
+<hr>
+<p class="ques">Intellektual tizimlarning oddiy misoli qaysi?</p>
+<div class="options">
+<span>Maslahat beruvchi dastur</span>
+</div>
+<hr>
+<p class="ques">Bilimlarni yangilash nimani anglatadi?</p>
+<div class="options">
+<span>Bilimlar bazasini to‘ldirish yoki o‘zgartirish</span>
+</div>
+<hr>
+<p class="ques">Intellektual tizimlar nimaga mo‘ljallangan?</p>
+<div class="options">
+<span>Murakkab muammolarni hal qilishga</span>
+</div>
+<hr>
+<p class="ques">Arxitektura deganda nimani tushunamiz?</p>
+<div class="options">
+<span>Tizim qismlarining qanday bog‘langanini</span>
+</div>
+<hr>
+<p class="ques">Intellektual tizimning asosiy maqsadi nima?</p>
+<div class="options">
+<span>To‘g‘ri va foydali qaror chiqarish</span>
+</div>
+<hr>
+<p class="ques">Bilimlarni taqdim etish nima?</p>
+<div class="options">
+<span>Bilimlarni kompyuter tushunadigan shaklda ifodalash</span>
+</div>
+<hr>
+<p class="ques">Mantiqiy yondashuv nimaga asoslanadi?</p>
+<div class="options">
+<span>Qoidalar va mantiqiy xulosalarga</span>
+</div>
+<hr>
+<p class="ques">Simvol usullari nimani bildiradi?</p>
+<div class="options">
+<span>Bilimlarni belgilar orqali ifodalash</span>
+</div>
+<hr>
+<p class="ques">Propozitsion mantiq nimani ifodalaydi?</p>
+<div class="options">
+<span>Rost yoki yolg‘on bo‘ladigan gaplarni</span>
+</div>
+<hr>
+<p class="ques">Predikat mantiqi nimani kengaytiradi?</p>
+<div class="options">
+<span>Obyektlar va ularning xususiyatlarini</span>
+</div>
+<hr>
+<p class="ques">Mantiqiy taqdimotning afzalligi nima?</p>
+<div class="options">
+<span>Aniq va formal xulosa chiqarish</span>
+</div>
+<hr>
+<p class="ques">Semantik tarmoq nima?</p>
+<div class="options">
+<span>Tushunchalar va ularning aloqalarini grafik ko‘rinishda ifodalash</span>
+</div>
+<hr>
+<p class="ques">Semantik tarmoqlarda tugunlar nimani bildiradi?</p>
+<div class="options">
+<span>Tushunchalarni</span>
+</div>
+<hr>
+<p class="ques">Semantik tarmoqlarda bog‘lanishlar nimani bildiradi?</p>
+<div class="options">
+<span>Tushunchalar o‘rtasidagi munosabatlarni</span>
+</div>
+<hr>
+<p class="ques">Freymlar nima?</p>
+<div class="options">
+<span>Obyektlar haqidagi tuzilgan bilimlar modeli</span>
+</div>
+<hr>
+<p class="ques">Freymlarda slotlar nimani bildiradi?</p>
+<div class="options">
+<span>Obyekt xususiyatlarini</span>
+</div>
+<hr>
+<p class="ques">Ontologiya nima?</p>
+<div class="options">
+<span>Tushunchalar va ularning o‘zaro bog‘liqliklarini rasmiy ifodalash</span>
+</div>
+<hr>
+<p class="ques">Ontologiyalar nimaga xizmat qiladi?</p>
+<div class="options">
+<span>Bilimlarni tartibga solish va ulashishga</span>
+</div>
+<hr>
+<p class="ques">Semantik usullarning afzalligi nimada?</p>
+<div class="options">
+<span>Tushunchalar orasidagi munosabatlarni aniq ko‘rsatadi</span>
+</div>
+<hr>
+<p class="ques">Mantiqiy va semantik yondashuvlar farqi nimada?</p>
+<div class="options">
+<span>Biri formal qoidaga, biri munosabatlarga asoslanadi</span>
+</div>
+<hr>
+<p class="ques">Simvol taqdimot nimaga qulay?</p>
+<div class="options">
+<span>Murakkab bilimlarni ifodalashga</span>
+</div>
+<hr>
+<p class="ques">Qaysi usul avtomatik xulosa chiqarishga qulay?</p>
+<div class="options">
+<span>Mantiqiy taqdimot</span>
+</div>
+<hr>
+<p class="ques">Qaysi usul tushunchalar orasidagi aloqalarni ko‘rsatishda yaxshi?</p>
+<div class="options">
+<span>Semantik tarmoqlar</span>
+</div>
+<hr>
+<p class="ques">Freymlar qaysi yondashuvga kiradi?</p>
+<div class="options">
+<span>Semantik yondashuvga</span>
+</div>
+<hr>
+<p class="ques">Turli taqdimot usullarini solishtirish nimaga kerak?</p>
+<div class="options">
+<span>Eng mos usulni tanlash uchun</span>
+</div>
+<hr>
+<p class="ques">Qidiruv masalasi nima?</p>
+<div class="options">
+<span>Muammoni holatlar fazosida yechim topish sifatida ifodalash</span>
+</div>
+<hr>
+<p class="ques">Qidiruv algoritmlarining maqsadi nima?</p>
+<div class="options">
+<span>Boshlang‘ich holatdan maqsad holatga yo‘l topish</span>
+</div>
+<hr>
+<p class="ques">Breadth-First Search (BFS) nimani anglatadi?</p>
+<div class="options">
+<span>Kenglik bo‘yicha qidirish</span>
+</div>
+<hr>
+<p class="ques">BFS qanday ishlaydi?</p>
+<div class="options">
+<span>Eng yaqin tugunlardan boshlab qidiradi</span>
+</div>
+<hr>
+<p class="ques">BFS ning asosiy afzalligi nima?</p>
+<div class="options">
+<span>Eng qisqa yo‘lni topishi</span>
+</div>
+<hr>
+<p class="ques">Depth-First Search (DFS) nimani anglatadi?</p>
+<div class="options">
+<span>Chuqurlik bo‘yicha qidirish</span>
+</div>
+<hr>
+<p class="ques">DFS qanday ishlaydi?</p>
+<div class="options">
+<span>Bitta yo‘l bo‘ylab chuqur ketib qidiradi</span>
+</div>
+<hr>
+<p class="ques">DFS ning asosiy afzalligi nima?</p>
+<div class="options">
+<span>Kam xotira talab qilishi</span>
+</div>
+<hr>
+<p class="ques">DFS ning kamchiligi nima?</p>
+<div class="options">
+<span>Optimal yechimni topmasligi mumkin</span>
+</div>
+<hr>
+<p class="ques">A* algoritmi qanday turga kiradi?</p>
+<div class="options">
+<span>Axborotlashtirilgan qidiruv</span>
+</div>
+<hr>
+<p class="ques">A* algoritmi nimaga asoslanadi?</p>
+<div class="options">
+<span>Xarajat va taxminiy bahoga</span>
+</div>
+<hr>
+<p class="ques">A* algoritmida h(n) nimani bildiradi?</p>
+<div class="options">
+<span>Maqsadgacha bo‘lgan taxminiy masofani</span>
+</div>
+<hr>
+<p class="ques">A* algoritmida g(n) nimani bildiradi?</p>
+<div class="options">
+<span>Boshlang‘ichdan hozirgi tugungacha bo‘lgan xarajatni</span>
+</div>
+<hr>
+<p class="ques">A* algoritmida f(n) nimaga teng?</p>
+<div class="options">
+<span>g(n) + h(n)</span>
+</div>
+<hr>
+<p class="ques">A* algoritmining afzalligi nimada?</p>
+<div class="options">
+<span>Optimal va tez yechim topishi</span>
+</div>
+<hr>
+<p class="ques">BFS va DFS ning asosiy farqi nimada?</p>
+<div class="options">
+<span>BFS kenglikda, DFS chuqurlikda qidiradi</span>
+</div>
+<hr>
+<p class="ques">Qaysi algoritm eng qisqa yo‘lni kafolatlaydi?</p>
+<div class="options">
+<span>BFS</span>
+</div>
+<hr>
+<p class="ques">Qaysi algoritm kam xotira talab qiladi?</p>
+<div class="options">
+<span>DFS</span>
+</div>
+<hr>
+<p class="ques">Qaysi algoritm baholash funksiyasidan foydalanadi?</p>
+<div class="options">
+<span>A*</span>
+</div>
+<hr>
+<p class="ques">Qidiruv algoritmlari ni solishtirish nimaga kerak?</p>
+<div class="options">
+<span>Muammo uchun eng mos algoritmni tanlashga</span>
+</div>
+<hr>
+<p class="ques">Evristika nima?</p>
+<div class="options">
+<span>Yechimni tez topishga yordam beruvchi taxminiy baholash</span>
+</div>
+<hr>
+<p class="ques">Evristik qidirush nimaga xizmat qiladi?</p>
+<div class="options">
+<span>Eng yaxshi yo‘lni tezroq topishga</span>
+</div>
+<hr>
+<p class="ques">Minimaks algoritmi qayerda qo‘llaniladi?</p>
+<div class="options">
+<span>O‘yinlar nazariyasida</span>
+</div>
+<hr>
+<p class="ques">Minimaks algoritmining maqsadi nima?</p>
+<div class="options">
+<span>Eng yaxshi strategiyani topish</span>
+</div>
+<hr>
+<p class="ques">Minimaks algoritmi qanday ishlaydi?</p>
+<div class="options">
+<span>Raqibning eng yaxshi yurishini hisobga olib qaror chiqaradi</span>
+</div>
+<hr>
+<p class="ques">O‘yinlar nazariyasi nimani o‘rganadi?</p>
+<div class="options">
+<span>Qarama-qarshi tomonlar o‘rtasidagi strategiyalarni</span>
+</div>
+<hr>
+<p class="ques">Alfa-beta kesish nimaga xizmat qiladi?</p>
+<div class="options">
+<span>Keraksiz shoxlarni qidiruvdan chiqarib tashlashga</span>
+</div>
+<hr>
+<p class="ques">Alfa-beta kesishning asosiy foydasi nimada?</p>
+<div class="options">
+<span>Hisoblashlarni kamaytirish</span>
+</div>
+<hr>
+<p class="ques">Alfa-beta kesish qaysi algoritmni yaxshilaydi?</p>
+<div class="options">
+<span>Minimaks algoritmini</span>
+</div>
+<hr>
+<p class="ques">Evristik funksiya nimani baholaydi?</p>
+<div class="options">
+<span>Holatning qanchalik yaxshi ekanini</span>
+</div>
+<hr>
+<p class="ques">O‘yinlarda holat nima?</p>
+<div class="options">
+<span>O‘yinning joriy vaziyati</span>
+</div>
+<hr>
+<p class="ques">Strategiya deganda nima tushuniladi?</p>
+<div class="options">
+<span>O‘yinda tanlanadigan harakatlar rejasi</span>
+</div>
+<hr>
+<p class="ques">Ikki o‘yinchili nol yig‘indili o‘yin nima?</p>
+<div class="options">
+<span>Bitta yutug‘i ikkinchisining yutqazishiga teng bo‘lgan o‘yin</span>
+</div>
+<hr>
+<p class="ques">Minimaks algoritmida MAX nimani bildiradi?</p>
+<div class="options">
+<span>Eng katta foydani olishga intiluvchi o‘yinchini</span>
+</div>
+<hr>
+<p class="ques">Minimaks algoritmida MIN nimani bildiradi?</p>
+<div class="options">
+<span>Raqibning foydasini kamaytiruvchi o‘yinchini</span>
+</div>
+<hr>
+<p class="ques">Alfa-beta kesishda alfa nimani bildiradi?</p>
+<div class="options">
+<span>MAX uchun eng yaxshi topilgan qiymatni</span>
+</div>
+<hr>
+<p class="ques">Alfa-beta kesishda beta nimani bildiradi?</p>
+<div class="options">
+<span>MIN uchun eng yaxshi topilgan qiymatni</span>
+</div>
+<hr>
+<p class="ques">Evristik qidirushning afzalligi nimada?</p>
+<div class="options">
+<span>Tezroq va samaraliroq yechim topadi</span>
+</div>
+<hr>
+<p class="ques">Evristik qidirushning kamchiligi nimada?</p>
+<div class="options">
+<span>Har doim optimal yechimni bermasligi mumkin</span>
+</div>
+<hr>
+<p class="ques">Evristik algoritmlar qayerda keng qo‘llaniladi?</p>
+<div class="options">
+<span>O‘yinlar va strategik masalalarda</span>
+</div>
+<hr>
+<p class="ques">Bilimlar bazasi nima?</p>
+<div class="options">
+<span>Tizimdagi faktlar va qoidalar to‘plami</span>
+</div>
+<hr>
+<p class="ques">Bilimlar bazasi vazifasi nima?</p>
+<div class="options">
+<span>Ma’lumotlarni saqlash va boshqarish</span>
+</div>
+<hr>
+<p class="ques">Ekspert tizim nima?</p>
+<div class="options">
+<span>Mutaxassis bilimlariga asoslangan intellektual tizim</span>
+</div>
+<hr>
+<p class="ques">Ekspert tizimning asosiy vazifasi nima?</p>
+<div class="options">
+<span>Foydalanuvchiga maslahat va qaror berish</span>
+</div>
+<hr>
+<p class="ques">Ekspert tizimning asosiy komponentlari qaysilar?</p>
+<div class="options">
+<span>Bilimlar bazasi, xulosa chiqarish mexanizmi, interfeys</span>
+</div>
+<hr>
+<p class="ques">Xulosa chiqarish mexanizmi nima qiladi?</p>
+<div class="options">
+<span>Bilimlar bazasidagi ma’lumotdan natija chiqaradi</span>
+</div>
+<hr>
+<p class="ques">Interfeys vazifasi nima?</p>
+<div class="options">
+<span>Foydalanuvchi bilan tizim o‘rtasida aloqa yaratadi</span>
+</div>
+<hr>
+<p class="ques">Amaliy ekspert tizim misoli qaysi?</p>
+<div class="options">
+<span>Tibbiy diagnostika dasturi</span>
+</div>
+<hr>
+<p class="ques">Bilimlar bazasidagi qoidalar nimani ifodalaydi?</p>
+<div class="options">
+<span>Agar–unda (IF–THEN) shaklidagi bilimlarni</span>
+</div>
+<hr>
+<p class="ques">Bilimlar bazasidagi faktlar nimani bildiradi?</p>
+<div class="options">
+<span>Haqiqiy holatlarni va ma’lumotlarni</span>
+</div>
+<hr>
+<p class="ques">Ekspert tizimlarning afzalligi nima?</p>
+<div class="options">
+<span>Tez va ishonchli qaror chiqarish</span>
+</div>
+<hr>
+<p class="ques">Ekspert tizimlarning kamchiligi nima?</p>
+<div class="options">
+<span>Murakkab bilimlarni yangilash qiyin</span>
+</div>
+<hr>
+<p class="ques">Xulosa chiqarish mexanizmi qanday ishlaydi?</p>
+<div class="options">
+<span>Bilimlar bazasidagi qoidalar asosida natija chiqaradi</span>
+</div>
+<hr>
+<p class="ques">Bilimlar bazasini yangilash nimaga yordam beradi?</p>
+<div class="options">
+<span>Yangi bilimlarni qo‘shish va tizimni takomillashtirish</span>
+</div>
+<hr>
+<p class="ques">Ekspert tizimlar qaysi sohalarda qo‘llaniladi?</p>
+<div class="options">
+<span>Tibbiyot, moliya, ta’lim, sanoat</span>
+</div>
+<hr>
+<p class="ques">Ekspert tizimlarda foydalanuvchi savolni qayerga kiritadi?</p>
+<div class="options">
+<span>Interfeys orqali</span>
+</div>
+<hr>
+<p class="ques">Bilimlar bazasining strukturasi qanday bo‘ladi?</p>
+<div class="options">
+<span>Faktlar va qoidalardan tashkil topgan</span>
+</div>
+<hr>
+<p class="ques">Tizimning to‘g‘ri qaror chiqarishi nimaga bog‘liq?</p>
+<div class="options">
+<span>Bilimlar bazasining to‘liqligi va xulosa mexanizmining ishlashiga</span>
+</div>
+<hr>
+<p class="ques">Amaliy ekspert tizim misoli qaysi?</p>
+<div class="options">
+<span>Diagnostika tizimi yoki maslahat tizimi</span>
+</div>
+<hr>
+<p class="ques">Ekspert tizimlarni qo‘llashdagi asosiy maqsad nima?</p>
+<div class="options">
+<span>Murakkab muammolarni tez va ishonchli hal qilish</span>
+</div>
+<hr>
+<p class="ques">Noaniqlik nima?</p>
+<div class="options">
+<span>Ma’lumot yoki hodisaning aniq bo‘lmagan holati</span>
+</div>
+<hr>
+<p class="ques">Noaniq sharoitda qaror qabul qilish nima?</p>
+<div class="options">
+<span>Aniq bo‘lmagan ma’lumot asosida qaror chiqarish</span>
+</div>
+<hr>
+<p class="ques">Ehtimollik modeli nima?</p>
+<div class="options">
+<span>Hodisalarning yuz berish ehtimolini ifodalovchi matematik model</span>
+</div>
+<hr>
+<p class="ques">Ehtimollik modellaridan nima uchun foydalaniladi?</p>
+<div class="options">
+<span>Noaniqlikni hisobga olib qaror qabul qilish uchun</span>
+</div>
+<hr>
+<p class="ques">Bayes tarmog‘i nima?</p>
+<div class="options">
+<span>Hodisalar o‘rtasidagi shartli ehtimolliklarni ifodalovchi grafik model</span>
+</div>
+<hr>
+<p class="ques">Bayes tarmog‘ining tuzilishi nimadan iborat?</p>
+<div class="options">
+<span>Tugunlar (hodisalar) va qirralar (munosabatlar)</span>
+</div>
+<hr>
+<p class="ques">Bayes tarmog‘i qaysi matematik asosga ega?</p>
+<div class="options">
+<span>Bayes qoidasi</span>
+</div>
+<hr>
+<p class="ques">Bayes tarmog‘i qanday ishlaydi?</p>
+<div class="options">
+<span>Tugunlar orasidagi shartli ehtimolliklarni hisoblab natija chiqaradi</span>
+</div>
+<hr>
+<p class="ques">Bayes tarmog‘i nimaga xizmat qiladi?</p>
+<div class="options">
+<span>Qaror qabul qilish va prognozlashga</span>
+</div>
+<hr>
+<p class="ques">Noaniqlikni ifodalashning afzalligi nima?</p>
+<div class="options">
+<span>Haqiqiy dunyodagi hodisalarni yaxshiroq modellashtirish</span>
+</div>
+<hr>
+<p class="ques">Bayes tarmog‘idagi tugun nimani bildiradi?</p>
+<div class="options">
+<span>Hodisa yoki o‘zgaruvchi</span>
+</div>
+<hr>
+<p class="ques">Bayes tarmog‘idagi qirra nimani bildiradi?</p>
+<div class="options">
+<span>Hodisalar orasidagi shartli bog‘lanishni</span>
+</div>
+<hr>
+<p class="ques">Bayes tarmog‘ida prognozlash nima qiladi?</p>
+<div class="options">
+<span>Ma’lumotlar asosida ehtimolliklarni hisoblaydi</span>
+</div>
+<hr>
+<p class="ques">Bayes tarmog‘ining afzalligi nimada?</p>
+<div class="options">
+<span>Noaniq ma’lumot bilan ishlay oladi</span>
+</div>
+<hr>
+<p class="ques">Bayes tarmog‘i qayerda qo‘llaniladi?</p>
+<div class="options">
+<span>Tibbiyot, moliya, sug‘urta, robototexnika</span>
+</div>
+<hr>
+<p class="ques">Ehtimollik modellarining asosiy maqsadi nima?</p>
+<div class="options">
+<span>Hodisalar yuz berish ehtimolini baholash</span>
+</div>
+<hr>
+<p class="ques">Noaniq sharoitda qaror qabul qilishning asosiy qiyinchiligi nima?</p>
+<div class="options">
+<span>To‘liq ma’lumot bo‘lmaganda to‘g‘ri qaror chiqarish</span>
+</div>
+<hr>
+<p class="ques">Bayes tarmog‘ida shartli ehtimollik nimani bildiradi?</p>
+<div class="options">
+<span>Bir hodisa boshqa hodisa yuz berishiga bog‘liq ehtimol</span>
+</div>
+<hr>
+<p class="ques">Bayes tarmog‘i va klassik ehtimollik farqi nima?</p>
+<div class="options">
+<span>Bayes shartli bog‘liqlikni hisoblaydi, klassik faqat mustaqil hodisalarni</span>
+</div>
+<hr>
+<p class="ques">Bayes tarmog‘i prognozlashda qanday yordam beradi?</p>
+<div class="options">
+<span>Noaniq ma’lumot asosida ehtimoliy natijalarni chiqaradi</span>
+</div>
+<hr>
+<p class="ques">Mashina o‘rganish nima?</p>
+<div class="options">
+<span>Kompyuterlarning ma’lumotlardan o‘rganib natija chiqarish qobiliyati</span>
+</div>
+<hr>
+<p class="ques">Mashina o‘rganishning asosiy maqsadi nima?</p>
+<div class="options">
+<span>Ma’lumot asosida qarorlar yoki prognozlar chiqarish</span>
+</div>
+<hr>
+<p class="ques">Mashina o‘rganishning asosiy yo‘nalishlaridan biri nima?</p>
+<div class="options">
+<span>Supervised learning (nazoratli o‘rganish)</span>
+</div>
+<hr>
+<p class="ques">Supervised learning nima qiladi?</p>
+<div class="options">
+<span>Belgilangan javoblar asosida modelni o‘rgatadi</span>
+</div>
+<hr>
+<p class="ques">Unsupervised learning nima qiladi?</p>
+<div class="options">
+<span>Javobsiz ma’lumotlar asosida naqshlar yoki guruhlar aniqlaydi</span>
+</div>
+<hr>
+<p class="ques">Reinforcement learning nima?</p>
+<div class="options">
+<span>Agent atrof-muhit bilan o‘zaro ta’sir qilib mukofot asosida o‘rganadi</span>
+</div>
+<hr>
+<p class="ques">kNN algoritmi nima?</p>
+<div class="options">
+<span>Eng yaqin qo‘shni namunalar asosida qaror chiqaruvchi algoritm</span>
+</div>
+<hr>
+<p class="ques">Decision Tree algoritmi nima qiladi?</p>
+<div class="options">
+<span>Ma’lumotlarni daraxt tuzilmasi orqali tasniflaydi</span>
+</div>
+<hr>
+<p class="ques">SVM (Support Vector Machine) nima uchun ishlatiladi?</p>
+<div class="options">
+<span>Ma’lumotlarni ajratish va tasniflash uchun</span>
+</div>
+<hr>
+<p class="ques">Mashina o‘rganishda trening to‘plami nima?</p>
+<div class="options">
+<span>Modelni o‘rganish uchun ishlatiladigan ma’lumotlar to‘plami</span>
+</div>
+<hr>
+<p class="ques">Test to‘plami nima?</p>
+<div class="options">
+<span>Modelni baholash uchun ishlatiladigan ma’lumotlar</span>
+</div>
+<hr>
+<p class="ques">Supervised learningning afzalligi nima?</p>
+<div class="options">
+<span>Aniqlik yuqori, natijasi aniq baholanadi</span>
+</div>
+<hr>
+<p class="ques">Unsupervised learningning afzalligi nima?</p>
+<div class="options">
+<span>Belgilanmagan naqshlarni aniqlay oladi</span>
+</div>
+<hr>
+<p class="ques">Reinforcement learningning afzalligi nima?</p>
+<div class="options">
+<span>Murakkab strategiyalarni o‘rganishga qulay</span>
+</div>
+<hr>
+<p class="ques">Mashina o‘rganish qaysi sohalarda qo‘llaniladi?</p>
+<div class="options">
+<span>Tibbiyot, moliya, transport, sanoat, robototexnika</span>
+</div>
+<hr>
+<p class="ques">kNN algoritmining asosiy printsipi nima?</p>
+<div class="options">
+<span>Eng yaqin qo‘shni namunalarni hisobga olish</span>
+</div>
+<hr>
+<p class="ques">Decision Tree daraxtining tugunlari nimani bildiradi?</p>
+<div class="options">
+<span>Savollar yoki qaror qoidalarini</span>
+</div>
+<hr>
+<p class="ques">SVM da "support vectors" nimani bildiradi?</p>
+<div class="options">
+<span>Qaror chegarasini belgilovchi ma’lumot nuqtalari</span>
+</div>
+<hr>
+<p class="ques">Mashina o‘rganishning asosiy cheklovlari nima?</p>
+<div class="options">
+<span>Katta ma’lumot va hisoblash resurslari talab qilishi</span>
+</div>
+<hr>
+<p class="ques">Mashina o‘rganish modelini baholash nimaga xizmat qiladi?</p>
+<div class="options">
+<span>Modelning aniqligi va samaradorligini tekshirish</span>
+</div>
+<hr>
+<p class="ques">Supervised learning nima?</p>
+<div class="options">
+<span>Belgilangan javoblar asosida modelni o‘rgatish usuli</span>
+</div>
+<hr>
+<p class="ques">Supervised learningning asosiy maqsadi nima?</p>
+<div class="options">
+<span>Ma’lumotlar asosida to‘g‘ri prognoz yoki tasniflash</span>
+</div>
+<hr>
+<p class="ques">Supervised learningda qanday vazifalar mavjud?</p>
+<div class="options">
+<span>Klassifikatsiya va regressiya</span>
+</div>
+<hr>
+<p class="ques">Klassifikatsiya vazifasi nima qiladi?</p>
+<div class="options">
+<span>Ma’lumotlarni oldindan belgilangan sinflarga ajratadi</span>
+</div>
+<hr>
+<p class="ques">Regressiya vazifasi nima qiladi?</p>
+<div class="options">
+<span>Ma’lumotlardan uzluksiz qiymatlarni prognozlaydi</span>
+</div>
+<hr>
+<p class="ques">Unsupervised learning nima?</p>
+<div class="options">
+<span>Javobsiz ma’lumotlardan naqshlar yoki tuzilmalarni aniqlash</span>
+</div>
+<hr>
+<p class="ques">Unsupervised learningning asosiy vazifalari qaysilar?</p>
+<div class="options">
+<span>Klasterlash va o‘lchovlarni kamaytirish</span>
+</div>
+<hr>
+<p class="ques">Klasterlash nima qiladi?</p>
+<div class="options">
+<span>Ma’lumotlarni o‘xshashlik asosida guruhlaydi</span>
+</div>
+<hr>
+<p class="ques">O‘lchovlarni kamaytirish nima uchun ishlatiladi?</p>
+<div class="options">
+<span>Ma’lumotlarning xususiyatlar sonini kamaytirib, tahlilni soddalashtirish</span>
+</div>
+<hr>
+<p class="ques">Model sifatini baholash nima qiladi?</p>
+<div class="options">
+<span>Modelning aniqligi va samaradorligini tekshiradi</span>
+</div>
+<hr>
+<p class="ques">Supervised learning misoli qaysi?</p>
+<div class="options">
+<span>Elektron pochta spam filtrlash</span>
+</div>
+<hr>
+<p class="ques">Unsupervised learning misoli qaysi?</p>
+<div class="options">
+<span>Mijozlarni segmentlash</span>
+</div>
+<hr>
+<p class="ques">Klassifikatsiyada qaysi algoritmlar ishlatiladi?</p>
+<div class="options">
+<span>kNN, Decision Tree, SVM</span>
+</div>
+<hr>
+<p class="ques">Regressiyada qaysi algoritmlar ishlatiladi?</p>
+<div class="options">
+<span>Linear Regression, Decision Tree Regression</span>
+</div>
+<hr>
+<p class="ques">Klasterlashda qaysi algoritm keng qo‘llaniladi?</p>
+<div class="options">
+<span>K-means</span>
+</div>
+<hr>
+<p class="ques">O‘lchovlarni kamaytirishda qaysi usul ishlatiladi?</p>
+<div class="options">
+<span>PCA (Principal Component Analysis)</span>
+</div>
+<hr>
+<p class="ques">Modelni baholashda qaysi ko‘rsatkichlar ishlatiladi?</p>
+<div class="options">
+<span>Aniqlik (Accuracy), F1-score, MSE</span>
+</div>
+<hr>
+<p class="ques">Supervised learningning afzalligi nima?</p>
+<div class="options">
+<span>Aniqlik yuqori va natija baholanishi mumkin</span>
+</div>
+<hr>
+<p class="ques">Unsupervised learningning afzalligi nima?</p>
+<div class="options">
+<span>Belgilanmagan naqshlarni aniqlay oladi</span>
+</div>
+<hr>
+<p class="ques">Supervised va unsupervised learning farqi nima?</p>
+<div class="options">
+<span>Supervisedda javoblar berilgan, unsupervisedda yo‘q</span>
+</div>
+<hr>
+<p class="ques">Biologik neyron nima?</p>
+<div class="options">
+<span>Inson yoki hayvon miyasidagi signal uzatuvchi hujayra</span>
+</div>
+<hr>
+<p class="ques">Sun’iy neyron nima?</p>
+<div class="options">
+<span>Biologik neyronni matematik model sifatida taqlid qiluvchi birlik</span>
+</div>
+<hr>
+<p class="ques">Sun’iy neyronning asosiy qismi nima?</p>
+<div class="options">
+<span>Kirishlar, vaznlar, aktivatsiya funksiyasi va chiqish</span>
+</div>
+<hr>
+<p class="ques">Perseptron nima?</p>
+<div class="options">
+<span>Eng oddiy sun’iy neyron tarmog‘i</span>
+</div>
+<hr>
+<p class="ques">Perseptronning vazifasi nima?</p>
+<div class="options">
+<span>Kirishlarni qayta ishlab chiqishni belgilangan sinfga tasniflash</span>
+</div>
+<hr>
+<p class="ques">Neyron tarmog‘ini o‘qitish nima qiladi?</p>
+<div class="options">
+<span>Xatoni kamaytirish orqali vaznlarni yangilaydi</span>
+</div>
+<hr>
+<p class="ques">Error backpropagation nima?</p>
+<div class="options">
+<span>Xatoni tarmoq bo‘ylab orqaga tarqatib vaznlarni yangilash algoritmi</span>
+</div>
+<hr>
+<p class="ques">Oddiy neyron tarmoqlarning cheklovi nima?</p>
+<div class="options">
+<span>Murakkab nochiziqli funksiyalarni to‘liq o‘rganolmasligi</span>
+</div>
+<hr>
+<p class="ques">Sun’iy neyron tarmoqlar qaysi yo‘nalishda ishlatiladi?</p>
+<div class="options">
+<span>Tasniflash, regressiya va prognozlash</span>
+</div>
+<hr>
+<p class="ques">Kirish vazn nima qiladi?</p>
+<div class="options">
+<span>Har bir kirish signali muhimligini belgilaydi</span>
+</div>
+<hr>
+<p class="ques">Aktivatsiya funksiya si nima?</p>
+<div class="options">
+<span>Neyron chiqishini belgilovchi matematik funksiya</span>
+</div>
+<hr>
+<p class="ques">Neyron tarmog‘ining chiqishi nima?</p>
+<div class="options">
+<span>Kirishlar va vaznlar asosida hisoblangan natija</span>
+</div>
+<hr>
+<p class="ques">Perseptron qaysi turdagi funksiyani o‘rganadi?</p>
+<div class="options">
+<span>Chiziqli ajratuvchi funksiya</span>
+</div>
+<hr>
+<p class="ques">Multiple Layer Perceptron (MLP) nima?</p>
+<div class="options">
+<span>Bir nechta yashirin qatlamli neyron tarmoq</span>
+</div>
+<hr>
+<p class="ques">Backpropagationning afzalligi nima?</p>
+<div class="options">
+<span>Murakkab tarmoqlarni ham o‘qitish imkonini beradi</span>
+</div>
+<hr>
+<p class="ques">Oddiy tarmoqlarning asosiy cheklovi qaysi?</p>
+<div class="options">
+<span>Nochiziqli masalalarni yechishda yomon natija beradi</span>
+</div>
+<hr>
+<p class="ques">Sun’iy neyron tarmoqlar qaysi sohalarda qo‘llaniladi?</p>
+<div class="options">
+<span>Tasvirni tanish, nutqni aniqlash, prognozlash</span>
+</div>
+<hr>
+<p class="ques">Perseptron o‘qitilishi nima orqali amalga oshadi?</p>
+<div class="options">
+<span>Vaznlarni yangilash orqali xatoni kamaytirish</span>
+</div>
+<hr>
+<p class="ques">Yashirin qatlam nima qiladi?</p>
+<div class="options">
+<span>Kirish va chiqish o‘rtasida xususiyatlarni chiqaradi</span>
+</div>
+<hr>
+<p class="ques">Sun’iy neyron tarmoqlarni o‘qitishdagi maqsad nima?</p>
+<div class="options">
+<span>Tarmoqning chiqishi to‘g‘ri natijaga moslashishini ta’minlash</span>
+</div>
+<hr>
+<p class="ques">Chuqur o‘rganish nima?</p>
+<div class="options">
+<span>Ko‘p qatlamli neyron tarmoqlar yordamida murakkab naqshlarni o‘rganish</span>
+</div>
+<hr>
+<p class="ques">Chuqur o‘rganishning asosiy maqsadi nima?</p>
+<div class="options">
+<span>Murakkab tasniflash va prognozlash vazifalarini yechish</span>
+</div>
+<hr>
+<p class="ques">CNN (Convolutional Neural Network) nima?</p>
+<div class="options">
+<span>Tasvirni qayta ishlashga mo‘ljallangan chuqur neyron tarmoq</span>
+</div>
+<hr>
+<p class="ques">CNN arxitekturasi qaysi qatlamlardan iborat?</p>
+<div class="options">
+<span>Konvolyutsion qatlam, pooling qatlam, to‘liq ulangan qatlam</span>
+</div>
+<hr>
+<p class="ques">Konvolyutsion qatlam nima qiladi?</p>
+<div class="options">
+<span>Kirish tasviridan xususiyatlarni chiqaradi</span>
+</div>
+<hr>
+<p class="ques">Pooling qatlamining vazifasi nima?</p>
+<div class="options">
+<span>Xususiyat xaritalarini siqib, hisoblashni kamaytiradi</span>
+</div>
+<hr>
+<p class="ques">To‘liq ulangan qatlam nima qiladi?</p>
+<div class="options">
+<span>CNNdan chiqqan xususiyatlarni yakuniy tasniflashga ishlatadi</span>
+</div>
+<hr>
+<p class="ques">CNN qaysi sohalarda qo‘llaniladi?</p>
+<div class="options">
+<span>Tasvirni tanish, video tahlil, yuzni aniqlash</span>
+</div>
+<hr>
+<p class="ques">AlexNet nima?</p>
+<div class="options">
+<span>2012-yilda tasvirni tanishda yirik CNN modeli</span>
+</div>
+<hr>
+<p class="ques">ResNet nima?</p>
+<div class="options">
+<span>Chuqur tarmoqlarda gradient yo‘qolishini kamaytiradigan tarmoq</span>
+</div>
+<hr>
+<p class="ques">CNNda aktivatsiya funksiyasi nima qiladi?</p>
+<div class="options">
+<span>Kirish signallarini non-lineer tarzda o‘zgartiradi</span>
+</div>
+<hr>
+<p class="ques">Konvolyutsion yadrolar (filters) nimaga xizmat qiladi?</p>
+<div class="options">
+<span>Tasvirdan xususiyatlarni ajratib olish</span>
+</div>
+<hr>
+<p class="ques">Chuqur o‘rganish va oddiy neyron tarmoq farqi nima?</p>
+<div class="options">
+<span>Chuqur tarmoq ko‘p qatlamli va murakkab naqshlarni o‘rganadi</span>
+</div>
+<hr>
+<p class="ques">CNNning afzalligi nimada?</p>
+<div class="options">
+<span>Tasvir va video tahlilida yuqori aniqlik</span>
+</div>
+<hr>
+<p class="ques">CNNning cheklovlari nima?</p>
+<div class="options">
+<span>Ko‘p hisoblash resurslarini talab qiladi</span>
+</div>
+<hr>
+<p class="ques">Zamonaviy CNN modellaridan biri nima?</p>
+<div class="options">
+<span>AlexNet</span>
+</div>
+<hr>
+<p class="ques">ResNetning asosiy g‘oyasi nima?</p>
+<div class="options">
+<span>Residual bog‘lanishlar yordamida chuqur tarmoqni o‘rgatish</span>
+</div>
+<hr>
+<p class="ques">CNNni o‘qitish uchun nima kerak?</p>
+<div class="options">
+<span>Katta hajmdagi belgilanmagan yoki belgilangan tasvir ma’lumotlari</span>
+</div>
+<hr>
+<p class="ques">Pooling turlari qaysilar?</p>
+<div class="options">
+<span>Max pooling va average pooling</span>
+</div>
+<hr>
+<p class="ques">CNNni prognozlashda nima ishlatiladi?</p>
+<div class="options">
+<span>Tasvirdan xususiyatlarni chiqarib, chiqishni hisoblash</span>
+</div>
+<hr>
+<p class="ques">Ketma-ket ma’lumotlar muammosi nima?</p>
+<div class="options">
+<span>Vaqt yoki tartib bo‘yicha bog‘langan ma’lumotlarni qayta ishlash masalasi</span>
+</div>
+<hr>
+<p class="ques">RNN (Recurrent Neural Network) nima?</p>
+<div class="options">
+<span>Ketma-ket ma’lumotlarni qayta ishlashga mo‘ljallangan neyron tarmoq</span>
+</div>
+<hr>
+<p class="ques">RNNning asosiy afzalligi nima?</p>
+<div class="options">
+<span>Oldingi holatlarni eslab, chiqishga ta’sir ko‘rsatadi</span>
+</div>
+<hr>
+<p class="ques">RNNning asosiy cheklovi nima?</p>
+<div class="options">
+<span>Uzoq muddatli bog‘liqliklarni o‘rganishda qiyinchilik</span>
+</div>
+<hr>
+<p class="ques">LSTM nima?</p>
+<div class="options">
+<span>Uzoq muddatli bog‘liqliklarni eslab qolish uchun maxsus RNN turi</span>
+</div>
+<hr>
+<p class="ques">LSTMning asosiy elementi nima?</p>
+<div class="options">
+<span>Eshiklar (gates) orqali xotirani boshqarish</span>
+</div>
+<hr>
+<p class="ques">NLP (Natural Language Processing) nima?</p>
+<div class="options">
+<span>Kompyuter yordamida matn va nutqni qayta ishlash texnologiyasi</span>
+</div>
+<hr>
+<p class="ques">NLP qaysi sohalarda qo‘llaniladi?</p>
+<div class="options">
+<span>Matn tasnifi, tarjima, chat-botlar, nutqni tanish</span>
+</div>
+<hr>
+<p class="ques">RNN matnni qayta ishlashda nima qiladi?</p>
+<div class="options">
+<span>Har bir so‘z yoki belgini ketma-ket o‘rganadi</span>
+</div>
+<hr>
+<p class="ques">LSTM matnni qayta ishlashda nima qiladi?</p>
+<div class="options">
+<span>Uzoq kontekstni eslab, prognozlarni yaxshilaydi</span>
+</div>
+<hr>
+<p class="ques">Transformer modeli nima?</p>
+<div class="options">
+<span>Parallel ketma-ketlikni qayta ishlash va self-attention mexanizmi bilan ishlash</span>
+</div>
+<hr>
+<p class="ques">BERT modeli nima?</p>
+<div class="options">
+<span>Pre-trained Transformer modeli bo‘lib, matn kontekstini tushunadi</span>
+</div>
+<hr>
+<p class="ques">RNN va LSTM farqi nima?</p>
+<div class="options">
+<span>LSTM uzoq bog‘liqlikni eslab qoladi, RNN qisqa muddatli xotiraga ega</span>
+</div>
+<hr>
+<p class="ques">NLPda tokenizatsiya nima qiladi?</p>
+<div class="options">
+<span>Matnni so‘z yoki belgilar bo‘yicha bo‘lish</span>
+</div>
+<hr>
+<p class="ques">Self-attention mexanizmi nima qiladi?</p>
+<div class="options">
+<span>Har bir tokenni boshqa tokenlarga bog‘lab kontekstni hisoblaydi</span>
+</div>
+<hr>
+<p class="ques">RNN/LSTMning afzalligi nimada?</p>
+<div class="options">
+<span>Ketma-ket va vaqt bog‘liq ma’lumotlarni o‘rganish</span>
+</div>
+<hr>
+<p class="ques">NLPning afzalligi nimada?</p>
+<div class="options">
+<span>Kompyuter matn va nutqni tushunishi va ishlashi</span>
+</div>
+<hr>
+<p class="ques">Zamonaviy NLP modellariga misol nima?</p>
+<div class="options">
+<span>Transformer va BERT</span>
+</div>
+<hr>
+<p class="ques">LSTM qaysi muammoni yechadi?</p>
+<div class="options">
+<span>Uzoq muddatli bog‘liqlikni o‘rganish muammosini</span>
+</div>
+<hr>
+<p class="ques">NLP va RNN/LSTMni birlashtirishning maqsadi nima?</p>
+<div class="options">
+<span>Matn va nutqni kontekstni hisobga olgan holda tahlil qilish</span>
+</div>
+<hr>
+<p class="ques">Kompyuter ko‘rishi nima?</p>
+<div class="options">
+<span>Kompyuterga vizual ma’lumotlarni tushunish va tahlil qilish imkonini beruvchi texnologiya</span>
+</div>
+<hr>
+<p class="ques">Kompyuter ko‘rishning asosiy vazifasi nima?</p>
+<div class="options">
+<span>Tasvir va videolardan foydali ma’lumotlarni aniqlash va qayta ishlash</span>
+</div>
+<hr>
+<p class="ques">Xususiyatlarni ajratib olish nima qiladi?</p>
+<div class="options">
+<span>Tasvirdagi muhim elementlar yoki naqshlarni aniqlaydi</span>
+</div>
+<hr>
+<p class="ques">Ob’ektni aniqlash nima uchun ishlatiladi?</p>
+<div class="options">
+<span>Tasvirdagi ma’lum ob’ektlarni aniqlash va ularni belgilash</span>
+</div>
+<hr>
+<p class="ques">Sahnani aniqlash nima qiladi?</p>
+<div class="options">
+<span>Tasvirning umumiy kontekstini va muhit tuzilishini tahlil qiladi</span>
+</div>
+<hr>
+<p class="ques">Kompyuter ko‘rish qaysi sohalarda qo‘llaniladi?</p>
+<div class="options">
+<span>Tibbiyot, transport, xavfsizlik, robototexnika, sanoat</span>
+</div>
+<hr>
+<p class="ques">Tibbiyotda kompyuter ko‘rish qanday ishlatiladi?</p>
+<div class="options">
+<span>Tibbiy tasvirlarni tahlil qilib kasalliklarni aniqlash</span>
+</div>
+<hr>
+<p class="ques">Transportda kompyuter ko‘rish qanday ishlatiladi?</p>
+<div class="options">
+<span>Avtonom transport vositalari uchun yo‘l va ob’ektlarni aniqlash</span>
+</div>
+<hr>
+<p class="ques">Xavfsizlikda kompyuter ko‘rish qanday ishlatiladi?</p>
+<div class="options">
+<span>Kameralar orqali yuzni tanish va xavfli vaziyatlarni aniqlash</span>
+</div>
+<hr>
+<p class="ques">Tasvirlarni qayta ishlash nima?</p>
+<div class="options">
+<span>Tasvirdan foydali ma’lumotlarni ajratish, optimallashtirish va analiz qilish</span>
+</div>
+<hr>
+<p class="ques">Edge detection nima qiladi?</p>
+<div class="options">
+<span>Tasvirdagi ob’ekt chegaralarini aniqlash</span>
+</div>
+<hr>
+<p class="ques">Thresholding nima qiladi?</p>
+<div class="options">
+<span>Tasvirni segmentlarga yoki qora-oq shaklga ajratadi</span>
+</div>
+<hr>
+<p class="ques">Tasvirni normalizatsiya qilish nima uchun kerak?</p>
+<div class="options">
+<span>Rang va yorqinlik farqlarini kamaytirib, tahlilni soddalashtirish</span>
+</div>
+<hr>
+<p class="ques">Tasvirlarni segmentlash nima qiladi?</p>
+<div class="options">
+<span>Tasvirdagi ob’ektlarni yoki mintaqalarni alohida guruhlarga ajratadi</span>
+</div>
+<hr>
+<p class="ques">CNN kompyuter ko‘rishda nima vazifa bajaradi?</p>
+<div class="options">
+<span>Tasvirdan xususiyatlarni chiqarib, ob’ektlarni aniqlaydi</span>
+</div>
+<hr>
+<p class="ques">Ob’ektni aniqlash algoritmlariga misol nima?</p>
+<div class="options">
+<span>YOLO, SSD</span>
+</div>
+<hr>
+<p class="ques">Tasvirni qayta ishlashda afzallik nima?</p>
+<div class="options">
+<span>Vizual ma’lumotlarni tez va aniqlik bilan tahlil qilish</span>
+</div>
+<hr>
+<p class="ques">Ob’ektni aniqlashning asosiy qiyinchiligi nima?</p>
+<div class="options">
+<span>Ob’ektlar turli burchak va yorqinlik sharoitida bo‘lishi</span>
+</div>
+<hr>
+<p class="ques">Feature map nima?</p>
+<div class="options">
+<span>Konvolyutsion qatlamdan chiqqan xususiyat xaritasi</span>
+</div>
+<hr>
+<p class="ques">Zamonaviy kompyuter ko‘rish modellariga misol nima?</p>
+<div class="options">
+<span>ResNet, VGG, EfficientNet</span>
+</div>
+<hr>
+<p class="ques">Mustahkamlash orqali o‘rganish (RL) nima?</p>
+<div class="options">
+<span>Agent atrof-muhit bilan o‘zaro ta’sir qilib mukofot asosida qaror qabul qiladigan o‘rganish usuli</span>
+</div>
+<hr>
+<p class="ques">RL masalasini qo‘yish nima degani?</p>
+<div class="options">
+<span>Agent, muhit va mukofot funksiyasini aniqlash orqali vazifani belgilash</span>
+</div>
+<hr>
+<p class="ques">Agent nima?</p>
+<div class="options">
+<span>RL muhitida qaror qabul qiluvchi va harakat qiluvchi subyekt</span>
+</div>
+<hr>
+<p class="ques">Muhit nima?</p>
+<div class="options">
+<span>Agent ishlayotgan va mukofot beradigan tashqi muhit</span>
+</div>
+<hr>
+<p class="ques">Mukofot nima qiladi?</p>
+<div class="options">
+<span>Agentning harakatlarini rag‘batlantiradi yoki kamaytiradi</span>
+</div>
+<hr>
+<p class="ques">Q-learning algoritmi nima?</p>
+<div class="options">
+<span>Q-qiymatlar jadvali orqali optimal harakat strategiyasini o‘rganadi</span>
+</div>
+<hr>
+<p class="ques">Policy Gradient algoritmi nima qiladi?</p>
+<div class="options">
+<span>Harakat siyosatini bevosita optimallashtirish orqali agentni o‘rgatadi</span>
+</div>
+<hr>
+<p class="ques">RL qaysi sohalarda qo‘llaniladi?</p>
+<div class="options">
+<span>O‘yinlar, robototexnika, avtonom transport, sanoat jarayonlari</span>
+</div>
+<hr>
+<p class="ques">RL-da mukofot funksiyasining vazifasi nima?</p>
+<div class="options">
+<span>Agentni maqsadga yo‘naltirish va o‘rganishni rag‘batlantirish</span>
+</div>
+<hr>
+<p class="ques">RL agenti nimani o‘rganadi?</p>
+<div class="options">
+<span>Atrof-muhit bilan o‘zaro ta’sir orqali optimal harakatlarni</span>
+</div>
+<hr>
+<p class="ques">Q-learning qanday tarzda optimal strategiyani topadi?</p>
+<div class="options">
+<span>Q-qiymatlar jadvali orqali tajriba asosida yangilanadi</span>
+</div>
+<hr>
+<p class="ques">Policy Gradient algoritmining afzalligi nima?</p>
+<div class="options">
+<span>Bevosita siyosatni optimallashtirib murakkab harakatlarni o‘rgatadi</span>
+</div>
+<hr>
+<p class="ques">RLda eksploratsiya nima?</p>
+<div class="options">
+<span>Agent yangi harakatlarni sinab ko‘rishi</span>
+</div>
+<hr>
+<p class="ques">RLda ekspluatatsiya nima?</p>
+<div class="options">
+<span>Agent avval o‘rgangan strategiyani ishlatishi</span>
+</div>
+<hr>
+<p class="ques">Robototexnikada RL qanday ishlatiladi?</p>
+<div class="options">
+<span>Robotlar harakatini optimal qilish va muhitga moslashish</span>
+</div>
+<hr>
+<p class="ques">O‘yinlarda RL qanday qo‘llaniladi?</p>
+<div class="options">
+<span>Agentlarni strategik qaror qabul qilishga o‘rgatish</span>
+</div>
+<hr>
+<p class="ques">RLning asosiy qiyinchiligi nima?</p>
+<div class="options">
+<span>Mukofot kechikishi va noaniqlik bilan ishlash</span>
+</div>
+<hr>
+<p class="ques">RL agentining maqsadi nima?</p>
+<div class="options">
+<span>Umumiy mukofotni maksimal qilish</span>
+</div>
+<hr>
+<p class="ques">RLni o‘qitishda feedback nima vazifa bajaradi?</p>
+<div class="options">
+<span>Agentga xato yoki to‘g‘ri harakatni ko‘rsatib o‘rganishni yo‘naltiradi</span>
+</div>
+<hr>
+<p class="ques">RLni zamonaviy amaliyotlarda qo‘llashning afzalligi nima?</p>
+<div class="options">
+<span>Murakkab va o‘zgaruvchan muhitlarda agentlarni samarali o‘rgatish</span>
+</div>
+<hr>
+<p class="ques">Intellektual agent nima?</p>
+<div class="options">
+<span>Atrof-muhit bilan o‘zaro ta’sir qilib maqsadga muvofiq qaror qabul qiladigan tizim</span>
+</div>
+<hr>
+<p class="ques">Intellektual agentning vazifasi nima?</p>
+<div class="options">
+<span>Ma’lumotni tahlil qilib, optimal harakatni tanlash</span>
+</div>
+<hr>
+<p class="ques">Agent turlari qaysilar?</p>
+<div class="options">
+<span>Reaktiv agent va maqsadli agent</span>
+</div>
+<hr>
+<p class="ques">Reaktiv agent nima qiladi?</p>
+<div class="options">
+<span>Atrof-muhit holatiga tez javob beruvchi agent</span>
+</div>
+<hr>
+<p class="ques">Maqsadli agent nima qiladi?</p>
+<div class="options">
+<span>Maqsadni hisobga olib harakatlarni rejalashtiradi</span>
+</div>
+<hr>
+<p class="ques">Ko‘p agentli tizim nima?</p>
+<div class="options">
+<span>Bir nechta agentlarning o‘zaro ta’siri bilan ishlaydigan tizim</span>
+</div>
+<hr>
+<p class="ques">Ko‘p agentli tizimlarda o‘zaro ta’sir nima uchun muhim?</p>
+<div class="options">
+<span>Agentlar bir-biriga moslashib, resurslarni samarali ishlatadi</span>
+</div>
+<hr>
+<p class="ques">Agentlar o‘zaro qanday ta’sir qiladi?</p>
+<div class="options">
+<span>Hamkorlik yoki raqobat orqali maqsadlarni amalga oshiradi</span>
+</div>
+<hr>
+<p class="ques">Ko‘p agentli tizimga misol nima?</p>
+<div class="options">
+<span>Avtonom dronlar guruhi</span>
+</div>
+<hr>
+<p class="ques">Reaktiv agentning afzalligi nima?</p>
+<div class="options">
+<span>Tez va sodda qaror qabul qila oladi</span>
+</div>
+<hr>
+<p class="ques">Maqsadli agentning afzalligi nima?</p>
+<div class="options">
+<span>Murakkab vazifalarni reja asosida hal qiladi</span>
+</div>
+<hr>
+<p class="ques">Ko‘p agentli tizimning afzalligi nima?</p>
+<div class="options">
+<span>Murakkab muhitlarda bir nechta agent bilan samarali ishlash</span>
+</div>
+<hr>
+<p class="ques">Agent nima asosida qaror qabul qiladi?</p>
+<div class="options">
+<span>Atrof-muhit holati va maqsadlar</span>
+</div>
+<hr>
+<p class="ques">Ko‘p agentli tizimlar qaysi sohalarda ishlatiladi?</p>
+<div class="options">
+<span>Robototexnika, transport, ishlab chiqarish, simulyatsiyalar</span>
+</div>
+<hr>
+<p class="ques">Agentlarning o‘zaro raqobati nima keltirib chiqaradi?</p>
+<div class="options">
+<span>Resurslar samarali taqsimlanishi yoki optimal strategiya tanlanishi</span>
+</div>
+<hr>
+<p class="ques">Kooperativ agentlar nima qiladi?</p>
+<div class="options">
+<span>Birgalikda maqsadga erishish uchun hamkorlik qiladi</span>
+</div>
+<hr>
+<p class="ques">Nol-samarali agent nima?</p>
+<div class="options">
+<span>Atrof-muhitga moslashmaydigan va maqsadga erisha olmaydigan agent</span>
+</div>
+<hr>
+<p class="ques">Ko‘p agentli tizimlarda konfliktni hal qilish nima qiladi?</p>
+<div class="options">
+<span>Agentlar o‘rtasidagi raqobat va nizolarni muvofiqlashtiradi</span>
+</div>
+<hr>
+<p class="ques">Agent tizimlarida qaror qabul qilish strategiyalari qaysilar?</p>
+<div class="options">
+<span>Qoidaga asoslangan, o‘rganishga asoslangan va maqsadga asoslangan strategiyalar</span>
+</div>
+<hr>
+<p class="ques">Intellektual agentning asosiy komponenti nima?</p>
+<div class="options">
+<span>Sensorlar, effektorlar va qaror qabul qilish mexanizmi</span>
+</div>
+<hr>
+<p class="ques">Ko‘p agentli tizimlarda sinxronizatsiya nima vazifa bajaradi?</p>
+<div class="options">
+<span>Agentlar harakatlarini va ma’lumot almashinishini muvofiqlashtiradi</span>
+</div>
+<hr>
